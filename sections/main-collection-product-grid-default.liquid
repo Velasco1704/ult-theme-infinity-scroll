@@ -1,0 +1,375 @@
+{%- comment -%} Encabezado y asignaciones liquid existentes {%- endcomment -%}
+{{- 'facets.css' | asset_url | stylesheet_tag -}}
+<script src="{{ 'collection-sort-default.js' | asset_url }}" defer></script>
+{%- liquid
+	assign enable_filtering = section.settings.enable_filtering
+	assign enable_sorting = section.settings.enable_sorting
+	assign pagination_type = section.settings.pagination_type
+	assign products_per_page = section.settings.products_per_page
+	assign columns_desktop = section.settings.columns_desktop
+	assign facets_desktop = section.settings.facets_desktop
+
+	unless enable_filtering
+		assign facets_desktop = 'drawer'
+	endunless
+-%}
+
+{%- for filter in collection.filters limit: 1 -%}{%- endfor -%}
+{%- comment -%} Facets mobile disabled for default collection {%- endcomment -%}
+
+		{%- paginate collection.products by products_per_page -%}
+      <div class="collection-container collection-container-default section-spacing-bottom">
+        <div class="collection-sort-count">
+          <div class="product-count">
+            <span class="facets__label" id="ProductCountLabelDefault">
+              {{ collection.all_products_count }} products
+            </span>
+          </div>
+          {%- if enable_sorting -%}
+          <div class="sort-by">
+            <facet-filters-form class="facet-filters-form">
+              <form class="form" action="{{ request.path }}" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M11.2248 6.27529C11.4689 6.51937 11.8646 6.51937 12.1086 6.27529L12.7084 5.67557V14.1667C12.7084 14.5119 12.9882 14.7917 13.3334 14.7917C13.6786 14.7917 13.9584 14.5119 13.9584 14.1667V5.67557L14.5581 6.27529C14.8022 6.51937 15.1979 6.51937 15.442 6.27529C15.6861 6.03122 15.6861 5.63548 15.442 5.39141L13.7753 3.72474C13.5312 3.48067 13.1356 3.48067 12.8915 3.72474L11.2248 5.39141C10.9807 5.63548 10.9807 6.03122 11.2248 6.27529Z" fill="white" style="fill:white;fill-opacity:1;"/>
+                <path d="M7.29166 14.3245L7.89139 13.7248C8.13546 13.4807 8.53116 13.4807 8.77525 13.7248C9.01933 13.9689 9.01933 14.3645 8.77525 14.6086L7.10861 16.2753C6.86453 16.5194 6.4688 16.5194 6.22472 16.2753L4.55806 14.6086C4.31398 14.3645 4.31398 13.9689 4.55806 13.7248C4.80213 13.4807 5.19786 13.4807 5.44194 13.7248L6.04166 14.3245V5.83337C6.04166 5.4882 6.32149 5.20837 6.66666 5.20837C7.01184 5.20837 7.29166 5.4882 7.29166 5.83337V14.3245Z" fill="white" style="fill:white;fill-opacity:1;"/>
+                </svg>
+                <span class="collection-sort-count__label" >Sort by:</span>
+                <div class="select-wrapper">
+                  {%- liquid
+                    assign sort_by = collection.sort_by | default: collection.default_sort_by
+                    assign sort_by_name = ''
+                    for option in collection.sort_options
+                      if option.value == sort_by
+                        assign sort_by_name = option.name
+                      endif
+                    endfor
+                  -%}
+                  <custom-select class="custom-select" data-auto-close="true">
+                    <button class="custom-select--button"><span class="custom-select--text">{{ sort_by_name }}</span> <span class="custom-select--arrow">{%- render 'svg-icons' with 'thb-select' -%}</span></button>
+                    <div class="custom-select--list">
+                      {%- for option in collection.sort_options -%}
+                        <button class="custom-select--item{% if option.value == sort_by %} selected{% endif %}" data-value="{{ option.value }}">{{ option.name }}</button>
+                      {%- endfor -%}
+                    </div>
+                    <input type="hidden" id="SortBy" name="sort_by" value="{{ sort_by }}">
+                  </custom-select>
+                </div>
+              </form>
+            </facet-filters-form>
+          </div>
+          {%- endif -%}
+        </div>
+        <div id="ProductGridContainer">
+          <div class="sidebar-container facets--{{ facets_desktop }} results--{{ collection.products.size }}">
+            {%- comment -%} Facets desktop disabled for default collection {%- endcomment -%}
+            <div class="container-product-grid">
+              <ul id="product-grid" data-id="{{ section.id }}" data-total-count="{{ collection.all_products_count }}" class="products collection row small-up-2 medium-up-{{ columns_desktop }} pagination--{{ pagination_type }}{% if collection.products.size == 0 %} collection--empty{%- endif -%}">
+                {%- if collection.products.size == 0 -%}
+                  <div class="collection-empty">
+                    {% render 'svg-icons' with 'thb-no-products' %}
+                    <p>
+                      {{ 'sections.collection_template.empty' | t }}<br>
+                      {%- if collection.terms -%}
+                      {{ 'sections.collection_template.use_fewer_filters_html' | t: link: collection.url, class: "standard-link" }}
+                      {%- endif -%}
+                    </p>
+                  </div>
+                {%- else -%}
+                  {%- for product in collection.products -%}
+                    {%- if product.available -%}
+                      {%- assign product_loop = forloop -%}
+                      {%- for block in section.blocks -%}
+                        {%- liquid
+                          assign display_promotion = false
+                          if product_loop.index == block.settings.promotion_position
+                            assign display_promotion = true
+                          endif
+
+                          if block.settings.promotion_collection != blank
+                            if collection.handle == block.settings.promotion_collection.handle and product_loop.index == block.settings.promotion_position
+                              assign display_promotion = true
+                            else
+                              assign display_promotion = false
+                            endif
+                          endif
+                        -%}
+                        {%- if display_promotion -%}
+                          {{- 'gallery.css' | asset_url | stylesheet_tag -}}
+                          <li class="promotion-column column promotion-column-width--{{ block.settings.promotion_width }} product-columns-{{ columns_desktop }}">
+                            {%- render 'product-promotion', block: block -%}
+                          </li>
+                        {%- endif -%}
+                      {%- endfor -%}
+                      <li class="column">
+                        {%- render 'product-card', product_card_product: product -%}
+                      </li>
+                    {%- endif -%}
+                  {%- endfor -%}
+                {%- endif -%}
+                <li class="loading-overlay">
+                  <div class="loading-overlay--sticky">
+                    {% render 'svg-icons' with 'thb-loading' %}
+                  </div>
+                </li>
+              </ul>
+              {% render 'pagination-default', paginate: paginate, pagination_type: pagination_type, id: section.id %}
+            </div>
+          </div>
+        </div>
+      </div>
+	{%- endpaginate -%}
+
+{% render 'compare-drawer' %}
+
+<style>
+.trustpilot-widget {
+  display: flex;
+}
+
+.tp-widget-wrapper {
+  text-align: start;
+  max-width: 100% ;
+}
+.collection-container-default {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+</style>
+{% schema %}
+  {
+    "name": "Product grid (Default)",
+    "tag": "section",
+    "class": "product-grid-section",
+    "settings": [
+      {
+        "type": "range",
+        "id": "products_per_page",
+        "min": 2,
+        "max": 48,
+        "step": 1,
+        "label": "Number of products",
+        "default": 12
+      },
+      {
+        "type": "range",
+        "id": "columns_desktop",
+        "min": 2,
+        "max": 5,
+        "step": 1,
+        "label": "Number of columns on desktop",
+        "default": 3
+      },
+      {
+        "type": "select",
+        "id": "pagination_type",
+        "options": [
+          {
+            "value": "paginated",
+            "label": "Paginated"
+          },
+          {
+            "value": "loadmore",
+            "label": "Click to load"
+          },
+          {
+            "value": "infinite",
+            "label": "Infinite scroll"
+          }
+        ],
+        "default": "infinite",
+        "label": "Pagination",
+        "info": "Choose how additional pages of products are navigated."
+      },
+      {
+        "type": "header",
+        "content": "Filtering and sorting"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_filtering",
+        "default": true,
+        "label": "Enable filtering",
+        "info": "Customize [filters](/admin/menus)"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_sorting",
+        "default": true,
+        "label": "Enable sorting"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_counts",
+        "default": true,
+        "label": "Show filter values count"
+      },
+      {
+        "type": "checkbox",
+        "id": "filter_color_swatches",
+        "label": "Show color swatches",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "filters_collapsed",
+        "default": false,
+        "label": "Collapse filters by default"
+      },
+      {
+        "type": "select",
+        "id": "facets_desktop",
+        "options": [
+          {
+            "value": "sidebar",
+            "label": "Sidebar"
+          },
+          {
+            "value": "drawer",
+            "label": "Drawer"
+          }
+        ],
+        "default": "sidebar",
+        "label": "Desktop position",
+        "info": "Position of filters on desktop"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "promotion",
+        "name": "Promotion",
+        "settings": [
+          {
+            "type": "collection",
+            "id": "promotion_collection",
+            "label": "Collection",
+            "info": "Show on specific collection only"
+          },
+          {
+            "type": "range",
+            "id": "promotion_position",
+            "min": 1,
+            "max": 24,
+            "step": 1,
+            "label": "Show in position",
+            "default": 1
+          },
+          {
+            "type": "select",
+            "id": "promotion_width",
+            "options": [
+              {
+                "value": "1",
+                "label": "1 column"
+              },
+              {
+                "value": "2",
+                "label": "2 columns"
+              }
+            ],
+            "default": "1",
+            "label": "Width"
+          },
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "text",
+            "id": "title",
+            "default": "Promotion",
+            "label": "Heading"
+          },
+          {
+            "type": "textarea",
+            "id": "text",
+            "default": "Advertise a promotion or a sale",
+            "label": "Description"
+          },
+          {
+            "id": "link_label",
+            "type": "text",
+            "label": "Button label",
+            "default": "Explore",
+            "info": "Leave the label blank to hide the button."
+          },
+          {
+            "type": "select",
+            "id": "content_position",
+            "label": "Content position",
+            "options": [
+              { "value": "top-left", "label": "Top left" },
+              { "value": "top-center", "label": "Top center" },
+              { "value": "top-right", "label": "Top right" },
+              { "value": "middle-left", "label": "Middle left" },
+              { "value": "middle-center", "label": "Middle center" },
+              { "value": "middle-right", "label": "Middle right" },
+              { "value": "bottom-left", "label": "Bottom left" },
+              { "value": "bottom-center", "label": "Bottom center" },
+              { "value": "bottom-right", "label": "Bottom right" }
+            ],
+            "default": "bottom-left"
+          },
+          {
+            "type": "select",
+            "id": "text_alignment",
+            "options": [
+              {
+                "value": "left",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "right",
+                "label": "Right"
+              }
+            ],
+            "default": "left",
+            "label": "Content alignment"
+          },
+          {
+            "id": "link",
+            "type": "url",
+            "label": "Button link"
+          },
+          {
+            "type": "checkbox",
+            "id": "use_text_button",
+            "label": "Use text button",
+            "default": false
+          },
+          {
+            "id": "block_link",
+            "type": "url",
+            "label": "Link",
+            "info": "This will allow you to set a link to the promotion"
+          },
+          {
+            "type": "header",
+            "content": "Colors"
+          },
+          {
+            "type": "color",
+            "id": "overlay_color",
+            "label": "Overlay",
+            "default": "#000000"
+          },
+          {
+            "type": "range",
+            "id": "overlay_opacity",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%",
+            "label": "Overlay opacity",
+            "default": 70
+          }
+        ]
+      }
+    ]
+  }
+{% endschema %}

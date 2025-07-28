@@ -88,12 +88,12 @@
       }
     },
     "product-grid": {
-      "type": "main-collection-product-grid",
+      "type": "main-collection-product-grid-default",
       "custom_css": [],
       "settings": {
         "products_per_page": 30,
         "columns_desktop": 5,
-        "pagination_type": "paginated",
+        "pagination_type": "infinite",
         "enable_filtering": false,
         "enable_sorting": true,
         "show_counts": false,
