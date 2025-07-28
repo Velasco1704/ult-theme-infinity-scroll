@@ -137,8 +137,8 @@
   justify-content: flex-start;
   align-items: center;
   width: 100%;
-  max-width: 1500px;
-  padding: 0 20px;
+  max-width: 1402px;
+  padding: 0 50px;
 }
 .collection-container-default .facet-filters-form .form {
   display: flex;
@@ -164,7 +164,27 @@
 }
 
 .collection-container-default #ProductGridContainer {
-  padding: 0 18px;
+  padding: 0 15px;
+  max-width: 1402px;
+}
+
+@media (min-width: 768px) {
+  .collection-container-default #ProductGridContainer,
+  .collection-container-default .collection-sort-count {
+    padding: 0 50px;
+  }
+}
+@media (min-width: 1424px) {
+  .collection-container-default #ProductGridContainer,
+  .collection-container-default .collection-sort-count {
+    padding: 0 30px;
+  }
+}
+@media (min-width: 1500px) {
+  .collection-container-default #ProductGridContainer,
+  .collection-container-default .collection-sort-count {
+    padding: 0;
+  }
 }
 
 </style>
