@@ -17,7 +17,11 @@ if (!customElements.get("theme-footer")) {
         this.animations_enabled = false;
       }
 
-      if (document.querySelector(".collection-container-default")) {
+      this.isCollectionDefault = document.querySelector(
+        ".collection-container-default"
+      );
+
+      if (this.isCollectionDefault && window.innerWidth < 1600) {
         this.animations_enabled = false;
       }
 
@@ -37,9 +41,14 @@ if (!customElements.get("theme-footer")) {
     setupAnimations() {
       let mm = gsap.matchMedia();
       this.wrapper.style.backgroundColor = this.footer_bg;
+
+      const desktopBreakpoint = this.isCollectionDefault
+        ? "(min-width: 1600px)"
+        : "(min-width: 768px)";
+
       mm.add(
         {
-          isDesktop: `(min-width: 768px)`,
+          isDesktop: desktopBreakpoint,
           reduceMotion: "(prefers-reduced-motion: reduce)",
         },
         (context) => {
