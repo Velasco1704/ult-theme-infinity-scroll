@@ -1,0 +1,35 @@
+{%- capture product_labels -%}
+  {%- if product.metafields.wk_custom_field.cus_delivery_speed != blank -%}
+    {%- if product.metafields.wk_custom_field.cus_delivery_speed == "Instant" -%}
+      <div class="product-card--label">
+        <div class="product-card--icon" style="display:inline-block; vertical-align:middle;">
+          <img src="https://cdn.shopify.com/s/files/1/0730/7332/8386/files/delivery.svg?v=1738369652" alt="Instant Delivery" style="width:12px; height:12px;">
+        </div>
+        <span style="display:inline-block; vertical-align:middle; margin-left:2px;">Instant</span>
+      </div>
+    {%- else -%}
+      <div class="product-card--label">
+        {{ product.metafields.wk_custom_field.cus_delivery_speed }}
+      </div>
+    {%- endif -%}
+  {%- endif -%}
+
+  {%- for i in (1..8) -%}
+    {%- liquid
+         assign setting_name = 'product_label_' | append: i
+         assign field = settings[setting_name]
+         assign field_array = field | split: '.'
+         assign field_namespace = field_array | first
+         assign field_name = field_array | last
+    -%}
+    {%- if product.metafields[field_namespace][field_name] != blank -%}
+      <div class="product-card--label">{{ product.metafields[field_namespace][field_name] }}</div>
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+
+{%- if product_labels != '' -%}
+  <div class="product-card--label-container" {{ block.shopify_attributes }}>
+    {{ product_labels }}
+  </div>
+{%- endif -%}

@@ -1,0 +1,110 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {}
+    },
+    "custom_liquid_VAghmP": {
+      "type": "custom-liquid",
+      "settings": {
+        "full_width": false,
+        "custom_liquid": "<style>\n        .back-container {\n            display: flex;\n            align-items: center;\n            cursor: pointer;\ngap:12px;\nmargin: 20px 0 8px;\n        }\n\n        .back-button {\n            width: 40px;\n            height: 40px;\n            border-radius: 50%;\n            background-color: transparent;\n            border: 1.5px solid #212338;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            transition: background-color 0.3s, transform 0.2s;\n        }\n\n        .back-button:hover {\n            background-color: rgba(255, 255, 255, .1); /* Negro completo al hacer hover */\n            transform: scale(1.1); /* Efecto de escala ligera */\n        }\n\n        .back-button img {\n            width: 32%;\n            height: 32%;\n        }\n\n        .back-button::before {\n            content: '';\n            display: none;\n        }\n\n        .back-text {\n            margin-left: 6px;\n            font-size: 16px;\n            color: white;\n        }\n    </style>\n</head>\n<body>\n    <div class=\"back-container\">\n        <button class=\"back-button\">\n            <img src=\"https://cdn.shopify.com/s/files/1/0730/7332/8386/files/left-arrow_1.svg?v=1740702783\" alt=\"Flecha izquierda\">\n        </button>\n        <span class=\"back-text\">Back</span>\n    </div>\n\n    <script>\n        document.querySelector('.back-container').addEventListener('click', function() {\n            window.history.back();\n        });\n    </script>"
+      }
+    },
+    "rich_text_zWBbDX": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_aaRp9F": {
+          "type": "subheading",
+          "settings": {
+            "text": "let us now!"
+          }
+        },
+        "heading_mQGAmr": {
+          "type": "heading",
+          "settings": {
+            "text": "Request Item",
+            "marker_style": "style1",
+            "size": "h1",
+            "marker_color": "#fd6262"
+          }
+        },
+        "text_7R3ipc": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Looking for something and can't find it? Request it here!</strong></p>",
+            "custom_liquid": "",
+            "size": "text-size-large"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_aaRp9F",
+        "heading_mQGAmr",
+        "text_7R3ipc"
+      ],
+      "custom_css": [],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "rgba(0,0,0,0)",
+        "color_heading": "linear-gradient(272deg, rgba(147, 13, 249, 1), rgba(97, 191, 255, 1) 100%)",
+        "color_text": "#ffffff",
+        "color_links": "#2c2d2e",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "contact_form_8CNWMJ": {
+      "type": "contact-form",
+      "blocks": {
+        "text_field_TTR89k": {
+          "type": "text_field",
+          "settings": {
+            "title": "Discord (optional)",
+            "use_long_text": false,
+            "is_required": false
+          }
+        },
+        "dropdown_field_PmdxiF": {
+          "type": "dropdown_field",
+          "settings": {
+            "title": "Select Game",
+            "values": "Brawl Stars, Clash of Clans, Fortnite, Grand Theft auto V, Genshin Impact, League of legends, Marvel Rivals, Roblox, Valorant"
+          }
+        }
+      },
+      "block_order": [
+        "text_field_TTR89k",
+        "dropdown_field_PmdxiF"
+      ],
+      "settings": {
+        "heading": "",
+        "marker_style": "style1",
+        "description": "",
+        "show_phone_number": false,
+        "marker_color": "#fd6262",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_liquid_VAghmP",
+    "rich_text_zWBbDX",
+    "contact_form_8CNWMJ"
+  ]
+}

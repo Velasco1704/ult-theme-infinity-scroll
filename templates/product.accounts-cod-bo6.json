@@ -1,0 +1,309 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "breadcrumbs",
+      "disabled": true,
+      "settings": {}
+    },
+    "main-product": {
+      "type": "main-product",
+      "blocks": {
+        "custom_liquid_6pPbkB": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  .visit-store-link {\n    color: #C960FF;\n    font-size: 14px;\n    font-weight: 500;\n    text-decoration: none;\n    transition: color 0.3s ease;\n  }\n  .visit-store-link:hover {\n    color: #ffffff;\n  }\n\n  .seller-avatar-container {\n    position: relative;\n    display: inline-block;\n  }\n\n  .wk_seller_store_logo {\n    width: 50px;\n    height: 50px;\n    border-radius: 50%;\n    overflow: hidden;\n    position: relative;\n    background: #222;\n    border: 1px solid #2C2E48; /* Añadido el borde */\n  }\n\n  .wk_seller_store_logo img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover; /* Asegura que la imagen llene el contenedor */\n    position: absolute;\n    top: 0;\n    left: 0;\n  }\n\n  .online-indicator {\n    position: absolute;\n    bottom: 0px;\n    right: 0px;\n    width: 16px;\n    height: 16px;\n    background-color: #00FF00;\n    border: 2px solid #0D0F13;\n    border-radius: 50%;\n    box-sizing: border-box;\n  }\n\n  .seller-name-container {\n    margin-left: 6px; /* Mueve el nombre del vendedor y el icono 6px a la derecha */\n  }\n\n  @media (max-width: 768px) {\n    .wk_seller_detail {\n      max-width: 150px;\n      white-space: nowrap;\n      overflow: hidden;\n      text-overflow: ellipsis;\n    }\n    .main-container {\n      padding-left: 12px !important;\n      padding-right: 12px !important;\n    }\n  }\n</style>\n\n<div class=\"main-container\" style=\"\n  background-color: #0D0F13;\n  border: 1px solid #2C2E48;\n  border-radius: 12px;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 12px 20px;\n  gap: 12px;\n  max-width: 100%;\n  margin: 12px 0; \n\">\n\n  <div style=\"display: flex; align-items: center; gap: 12px;\">\n    <div class=\"seller-avatar-container\">\n      <div class=\"wk_seller_store_logo\" data-productid=\"{{ product.id }}\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0730/7332/8386/files/seller.svg?v=1738794076\" alt=\"Seller Logo\">\n      </div>\n      <div class=\"online-indicator\"></div>\n    </div>\n\n    <div style=\"display: flex; flex-direction: column; gap: 0px;\">\n      <div class=\"seller-name-container\" style=\"display: flex; align-items: center; gap: 8px;\">\n        <div class=\"wk_seller_detail clearfix\" data-productid=\"{{ product.id }}\" style=\"font-size: 16px; font-weight: 500; color: #ffffff;\">\n          Seller\n        </div>\n        <img src=\"https://cdn.shopify.com/s/files/1/0730/7332/8386/files/verified.svg\" alt=\"Verified\" style=\"width: 20px; height: 20px;\">\n      </div>\n      <div class='wk-rateit'></div>\n    </div>\n  </div>\n\n  <a href=\"{{ product.vendor | url_for_vendor }}\" class=\"visit-store-link\">\n    Visit Store &gt;\n  </a>\n</div>\n\n<script>\n  document.addEventListener(\"DOMContentLoaded\", function() {\n    var logo = document.querySelector('.wk_seller_store_logo img');\n    if (logo) {\n      logo.onerror = function() {\n        this.src = \"https://cdn.shopify.com/s/files/1/0730/7332/8386/files/seller.svg?v=1738794076\";\n      };\n    }\n  });\n</script>"
+          }
+        },
+        "custom_liquid_a6XBtd": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "{% if product.published_at %}\n  <div style=\"font-size: 12px; margin-bottom: 8px; display: flex; align-items: center; gap: 8px;\">\n  \n    <span>Published on: {{ product.published_at | date: \"%B %d, %Y\" }}</span>\n  </div>\n{% endif %}"
+          }
+        },
+        "custom_liquid_ha3FmQ": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<span style=\"text-transform: uppercase; font-size: 11px; letter-spacing: 2px;\">{{ product.type }}</span>"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "show_products_rating": false,
+            "show_products_rating_average": false,
+            "show_custom_badges": true
+          }
+        },
+        "inventory_level_frQUHK": {
+          "type": "inventory_level",
+          "settings": {
+            "show_inventory_notice": "always",
+            "show_inventory_count": "always",
+            "inventory_notice_pulse": true,
+            "inventory_notice_bar": false,
+            "inventory_notice_threshold": 10,
+            "inventory_notice_base": 20
+          }
+        },
+        "icon_list_aNxjhE": {
+          "type": "icon_list",
+          "settings": {
+            "icon_1_icon": "box",
+            "icon_1_image": "shopify://shop_images/globe.svg",
+            "icon_1_text": "",
+            "icon_2_icon": "star",
+            "icon_2_image": "shopify://shop_images/rank_0e7756a0-f53e-4598-a560-40ba00b2fc4a.svg",
+            "icon_2_text": "",
+            "icon_3_icon": "price_tag",
+            "icon_3_image": "shopify://shop_images/devices.svg",
+            "icon_3_text": "Platform: {{ product.metafields.wk_custom_field.cus_cod_platform.value }}",
+            "icon_4_icon": "banana",
+            "icon_4_image": "shopify://shop_images/delivery_49cb85a4-bf2e-4409-98ef-e57b4459337b.svg",
+            "icon_4_text": "Delivery: {{ product.metafields.wk_custom_field.cus_delivery_speed.value }}"
+          }
+        },
+        "custom_liquid_7CgkMy": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div style=\"display: flex; align-items: center; justify-content: left; gap: 16px; position: relative; top: -4px; height: 16px; padding: 0px;\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0730/7332/8386/files/wax-seal.svg?v=1741018733\" \n         alt=\"Warranty Seal\" \n         width=\"20\" \n         height=\"20\">\n    <span style=\"color: #ffc439; font-weight: bold; font-size: 14px;\">Warranty: 90 Days</span>\n</div>"
+          }
+        },
+        "separator_UTKNJC": {
+          "type": "separator",
+          "settings": {}
+        },
+        "custom_liquid_tyqCyp": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% if product.type == 'Valorant Account' %}\n  {{custom.testingmario}}\n{% elsif product.type == 'Health' %}\n  This is a health potion!\n{% endif %}"
+          }
+        },
+        "description_kUtFKn": {
+          "type": "description",
+          "settings": {
+            "seo_text_max_height": 300,
+            "seo_text_read_more": "Read more",
+            "seo_text_read_less": "Read less"
+          }
+        },
+        "variant_picker_bmH8bJ": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_picker": true,
+            "color_picker_size": "regular",
+            "color_picker_use_variants": false,
+            "variant_is_disabled": true,
+            "sizing_guide_variant": "Size",
+            "sizing_guide_text": "Sizing guide",
+            "sizing_guide_icon": "clipboard",
+            "sizing_guide_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "complementary_hQ3pVM": {
+          "type": "complementary",
+          "settings": {
+            "block_heading": "Bundle and save with:",
+            "product_list_limit": 3
+          }
+        },
+        "custom_liquid_g8XJAb": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"secure-payment\">\n  <div class=\"icon\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0730/7332/8386/files/shield.svg?v=1739410228\" alt=\"Shield Icon\">\n  </div>\n  <div class=\"text\">\n    100% Secure payments guaranteed by \n    <a href=\"https://shop.tapin.gg/pages/secure-shield-buyer\">Secure Shield</a> and our \n    <a href=\"https://shop.tapin.gg/pages/tapin-refund-and-return-policy\">Refund Policy</a>.\n  </div>\n</div>\n\n<style>\n  .secure-payment {\n    display: flex;\n    align-items: center;\n    background-color: #0D0F13;\n    padding: 20px;\n    border-radius: 12px;\n    color: white;\n    font-size: 15px;\n    margin-bottom: 20px;\n    border: 1.5px solid #2C2E48;\n  }\n\n  .secure-payment .icon {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    width: 32px;\n    height: 32px;\n    margin-right: 20px;\n  }\n\n  .secure-payment .icon img {\n    width: 32px;  \n    height: 32px;\n  }\n\n  .secure-payment .text a {\n    color: #C960FF;\n    text-decoration: none;\n    font-weight: bold;\n  }\n\n  .secure-payment .text a:hover {\n    text-decoration: underline;\n  }\n\n@media (max-width: 768px) {\n.secure-payment {\nfont-size: 14px;\npadding: 16px;}\n\n    .secure-payment .icon {\n      width: 60px;\n      height: 60px;\n    }\n\n    .secure-payment .icon img {\n      width: 60px;\n      height: 60px;\n    }\n  }\n\n</style>"
+          }
+        },
+        "payment_security_fGLP4p": {
+          "type": "payment_security",
+          "settings": {
+            "has_border": false,
+            "heading": "Payment Methods",
+            "show_payment_icons": true,
+            "security_heading": "",
+            "security_image_width": 30
+          }
+        }
+      },
+      "block_order": [
+        "custom_liquid_6pPbkB",
+        "custom_liquid_a6XBtd",
+        "custom_liquid_ha3FmQ",
+        "title",
+        "inventory_level_frQUHK",
+        "icon_list_aNxjhE",
+        "custom_liquid_7CgkMy",
+        "separator_UTKNJC",
+        "custom_liquid_tyqCyp",
+        "description_kUtFKn",
+        "variant_picker_bmH8bJ",
+        "buy_buttons",
+        "complementary_hQ3pVM",
+        "custom_liquid_g8XJAb",
+        "payment_security_fGLP4p"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 1068px) {.product-grid-container {display: grid; align-items: start; gap: clamp(30px, 5%, 30px); grid-template-columns: 1fr 1fr; }}",
+        "h1 {color: #fff;}",
+        ".product-thumbnail {width: 60px; height: 60px; display: flex; justify-content: center;}",
+        ".product-thumbnail img {object-fit: cover;}",
+        ".product--icon-list {font-size: 0.9375rem; color: #fff; top: -1px;}",
+        ".product--icon-list span {vertical-align: top;}",
+        ".complementary-products--inner {display: flex; flex-direction: column;}",
+        ".product-card-small {width: 100%;}"
+      ],
+      "settings": {
+        "enable_sticky_add_to_cart": true,
+        "show_taxes_included": false,
+        "thumbnail_position": "bottom",
+        "media_aspect_ratio": "adapt",
+        "display_captions": false,
+        "hide_variants": false,
+        "lightbox": true,
+        "enable_video_looping": false,
+        "media_fullwidth_mobile": false,
+        "media_show_prevnext_mobile": false
+      }
+    },
+    "spacer_H4MApg": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 50,
+        "spacer_desktop": 60,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "multicolumn_idewBw": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_WaM6bQ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step1.svg",
+            "image_full_width": false,
+            "image_link": "",
+            "title": "1. Complete your payment",
+            "text": "<p>Finalize your purchase quickly and securely.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_TFGb7y": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step2.svg",
+            "image_full_width": false,
+            "image_link": "",
+            "title": "2. Check your email",
+            "text": "<p>You will receive an email shortly with all the details of your game account.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_DyaJnw": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step3.svg",
+            "image_full_width": false,
+            "image_link": "",
+            "title": "3. Log in to your account",
+            "text": "<p>Access your new account and verify that everything is as expected.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_zHMe38": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step4_4773062a-4799-4d7e-bb2f-9206ad6679b7.svg",
+            "image_full_width": false,
+            "image_link": "",
+            "title": "4. Enjoy your new account!",
+            "text": "<p>Everything is set up for you to start playing and enjoy the experience.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_WaM6bQ",
+        "column_TFGb7y",
+        "column_DyaJnw",
+        "column_zHMe38"
+      ],
+      "settings": {
+        "heading": "",
+        "marker_style": "style1",
+        "description": "",
+        "columns_desktop": 4,
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "text_alignment": "center",
+        "heading_size": "h5",
+        "color_heading": "#ffffff",
+        "marker_color": "#fd6262",
+        "color_text": "#cacce7",
+        "color_links": "#c960ff",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "heading": "You may also like",
+        "description": "<p>Other interesting offers are waiting for you.</p>",
+        "mobile_swipe": true,
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "recently_viewed_products_MVRLnF": {
+      "type": "recently-viewed-products",
+      "settings": {
+        "heading": "Recently viewed offers",
+        "description": "",
+        "mobile_swipe": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "spacer_aGzUif": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 100,
+        "spacer_desktop": 200,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "main-product",
+    "spacer_H4MApg",
+    "multicolumn_idewBw",
+    "product-recommendations",
+    "recently_viewed_products_MVRLnF",
+    "spacer_aGzUif"
+  ]
+}

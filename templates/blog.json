@@ -1,0 +1,168 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "breadcrumbs",
+      "settings": {}
+    },
+    "rich_text_UY6rAB": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_LJHYpz": {
+          "type": "subheading",
+          "settings": {
+            "text": "Blog"
+          }
+        },
+        "heading_KWfNRx": {
+          "type": "heading",
+          "settings": {
+            "text": "News, Tips & Guides",
+            "marker_style": "style1",
+            "size": "h2",
+            "marker_color": "#fd6262"
+          }
+        },
+        "text_kcryJm": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Your ultimate hub for the latest gaming news, pro tips, and in-depth guides to enhance your gaming experience.</p>",
+            "custom_liquid": "",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_LJHYpz",
+        "heading_KWfNRx",
+        "text_kcryJm"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "rgba(0,0,0,0)",
+        "color_heading": "linear-gradient(275deg, rgba(180, 24, 223, 1), rgba(19, 216, 255, 1) 100%)",
+        "color_text": "#cacce7",
+        "color_links": "#2c2d2e",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "featured_blog_post_YMGXe6": {
+      "type": "featured-blog-post",
+      "settings": {
+        "heading": "Featured post",
+        "marker_style": "style1",
+        "description": "",
+        "article": "blog/fortnite-fncs-pro-am-coming-to-los-angeles-everything-you-need-to-know",
+        "layout": "image_first",
+        "image_ratio": "landscape",
+        "show_date": true,
+        "show_excerpt": true,
+        "show_read_more": true,
+        "marker_color": "#fd6262",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "main-blog-header": {
+      "type": "main-blog-header",
+      "settings": {
+        "heading": "Latest Post",
+        "description": "",
+        "show_category_list": true
+      }
+    },
+    "main-blog": {
+      "type": "main-blog",
+      "custom_css": [],
+      "settings": {
+        "blog_layout": "style3",
+        "image_ratio": "landscape",
+        "show_date": true,
+        "show_excerpt": true,
+        "show_read_more": true
+      }
+    },
+    "email_signup_zX6Pkh": {
+      "type": "email-signup",
+      "blocks": {
+        "image_CBmLNw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/newsletter-icon.svg"
+          }
+        },
+        "space_irwDT9": {
+          "type": "space",
+          "settings": {
+            "height": 20
+          }
+        },
+        "heading_r6UTfC": {
+          "type": "heading",
+          "settings": {
+            "text": "Newsletter",
+            "heading_size": "h3"
+          }
+        },
+        "text_dgNaXJ": {
+          "type": "text",
+          "settings": {
+            "text": "A top resource for innovative gaming news, expert advice, and tutorials!",
+            "description_size": "small"
+          }
+        },
+        "form_XY4QFB": {
+          "type": "form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "image_CBmLNw",
+        "space_irwDT9",
+        "heading_r6UTfC",
+        "text_dgNaXJ",
+        "form_XY4QFB"
+      ],
+      "settings": {
+        "full_width": false,
+        "color_bg": "#0f1218",
+        "color_text": "#cacce7",
+        "color_heading": "#ffffff",
+        "color_border": "#464f61",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "spacer_eM8b3e": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 80,
+        "spacer_desktop": 150,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "rich_text_UY6rAB",
+    "featured_blog_post_YMGXe6",
+    "main-blog-header",
+    "main-blog",
+    "email_signup_zX6Pkh",
+    "spacer_eM8b3e"
+  ]
+}

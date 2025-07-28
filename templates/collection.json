@@ -1,0 +1,113 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "breadcrumbs",
+      "custom_css": [],
+      "settings": {}
+    },
+    "image_with_text_overlay_ghzDqd": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "subheading_HiJPcR": {
+          "type": "subheading",
+          "settings": {
+            "text": "{{ collection.metafields.custom.game_genre.value }}"
+          }
+        },
+        "heading_PayD8C": {
+          "type": "heading",
+          "settings": {
+            "text": "{{ collection.title }}",
+            "heading_size": "h1"
+          }
+        },
+        "text_QpeiGd": {
+          "type": "text",
+          "settings": {
+            "text": "{{ collection.description }}",
+            "description_size": "small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_HiJPcR",
+        "heading_PayD8C",
+        "text_QpeiGd"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "image": "{{ collection.metafields.custom.game_banner.value }}",
+        "image_parallax": true,
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-auto",
+        "full_width": true,
+        "content_width": "medium",
+        "content_position": "middle-left",
+        "text_alignment": "left",
+        "text_color": "#ffffff",
+        "overlay_color": "#050608",
+        "overlay_opacity": 40,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "wk_seller_category_qhVpdr": {
+      "type": "wk-seller-category",
+      "settings": {}
+    },
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "custom_css": [
+        ".template-header--subcollection {padding: 40px 20px 40px 20px; border-radius: 20px; font-size: 1.1rem;}",
+        ".template-header--subcollection:hover {background-color: #161a23;}",
+        ".template-header--subcollection img {width: 50px; height: 50px; border-radius: 12px;}"
+      ],
+      "settings": {
+        "show_collection_image": true,
+        "collection_image_ratio": "adapt",
+        "collection_image_width": "small",
+        "show_collection_description": true,
+        "seo_text_read_more": "Read more",
+        "seo_text_read_less": "Read less",
+        "seo_text_max_height": 200,
+        "show_subcollections": true,
+        "color_subcollection_bg": "#171c25",
+        "color_subcollection_text": "#ffffff",
+        "display_description": true
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "custom_css": [],
+      "settings": {
+        "products_per_page": 30,
+        "columns_desktop": 5,
+        "pagination_type": "paginated",
+        "enable_filtering": false,
+        "enable_sorting": true,
+        "show_counts": false,
+        "filter_color_swatches": false,
+        "filters_collapsed": true,
+        "facets_desktop": "sidebar"
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "image_with_text_overlay_ghzDqd",
+    "wk_seller_category_qhVpdr",
+    "template-header",
+    "product-grid"
+  ]
+}

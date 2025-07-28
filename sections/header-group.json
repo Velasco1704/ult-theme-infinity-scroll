@@ -1,0 +1,134 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "888fc484-50e5-4566-bad6-41e835d00d5f": {
+          "type": "text",
+          "settings": {
+            "icon": "none",
+            "text": "☀️ Summer Sale Alert! - 20% OFF! Grab rare accounts & items before the deals disappear!",
+            "link": "",
+            "color_bg": "#a42ae2",
+            "color_text": "#ffffff"
+          }
+        },
+        "text_8wwgng": {
+          "type": "text",
+          "settings": {
+            "icon": "none",
+            "text": "☀️ Summer Sale Alert! - 20% OFF! Grab rare accounts & items before the deals disappear!",
+            "link": "",
+            "color_bg": "#3f72e5",
+            "color_text": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "888fc484-50e5-4566-bad6-41e835d00d5f",
+        "text_8wwgng"
+      ],
+      "settings": {
+        "announcement_bar": true,
+        "announcement_bar_homepage_only": true,
+        "announcement_bar_layout": "marquee",
+        "direction": "left",
+        "speed": "30s",
+        "use_block_colors": true,
+        "autoplay": false,
+        "autoplay_length": 5
+      }
+    },
+    "header-secondary-menu": {
+      "type": "header-secondary-menu",
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "secondary_menu": "secondary-menu",
+        "show_language_switcher": false,
+        "show_currency_switcher": true,
+        "show_social_media": false
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "megamenu_sidebar_GAAA9D": {
+          "type": "megamenu_sidebar",
+          "disabled": true,
+          "settings": {
+            "position": "1",
+            "content_collection_image": false,
+            "content_product_image": true
+          }
+        },
+        "megamenu_sidebar_LXbnVc": {
+          "type": "megamenu_sidebar",
+          "disabled": true,
+          "settings": {
+            "position": "2",
+            "content_collection_image": false,
+            "content_product_image": true
+          }
+        }
+      },
+      "block_order": [
+        "megamenu_sidebar_GAAA9D",
+        "megamenu_sidebar_LXbnVc"
+      ],
+      "custom_css": [
+        ".mega-menu-sidebar--content-image {border-radius: 20px;}"
+      ],
+      "settings": {
+        "sticky_header": true,
+        "full_width": false,
+        "logo": "shopify://shop_images/logo1.svg",
+        "logo_height_range": 50,
+        "logo_height_range_mobile": 34,
+        "style": "style2",
+        "header_shadow": "header--shadow-medium",
+        "menu": "navbar",
+        "cart_icon": "bag",
+        "minimized_search": false,
+        "transparent_header": false,
+        "show_social_links": false,
+        "show_language_switcher": false,
+        "show_currency_switcher": false
+      }
+    },
+    "header-mobile-navigation": {
+      "type": "header-mobile-navigation",
+      "disabled": true,
+      "settings": {
+        "mobile_nav": "navbar",
+        "color_links": "#c960ff",
+        "color_bg": "#050608"
+      }
+    },
+    "custom_liquid_zFdwL7": {
+      "type": "custom-liquid",
+      "settings": {
+        "full_width": true,
+        "custom_liquid": "<script>\n  window.addEventListener('load', function() {\n  var _learnq = window._learnq || [];\n  function addedToCart() {\n   fetch(`${window.location.origin}/cart.js`)\n   .then(res => res.clone().json().then(data => {\n    var cart = {\n      total_price: data.total_price/100,\n      $value: data.total_price/100,\n      total_discount: data.total_discount,\n      original_total_price: data.original_total_price/100,\n      items: data.items\n    }\n    if (item !== 'undefined') {\n      cart = Object.assign(cart, item)\n    }\n    if (klAjax) {\n       _learnq.push(['track', 'Added to Cart', cart]);\n       klAjax = false;\n      }\n   }))\n  };\n  (function (ns, fetch) {\n    ns.fetch = function() {\n      const response = fetch.apply(this, arguments);\n      response.then(res => {\n        if (`${window.location.origin}/cart/add.js`\n          .includes(res.url) && res.url !== '') {\n              addedToCart()\n        }\n      });\n      return response\n     }\n  }(window, window.fetch));\n  var klAjax = true;\n  var atcButtons = document.querySelectorAll(\"form[action*='/cart/add'] button[type='submit']\");\n  for (var i = 0; i < atcButtons.length; i++) { \n    atcButtons[i].addEventListener(\"click\", function() {\n      if (klAjax) {\n        _learnq.push(['track', 'Added to Cart', item]);\n        klAjax = false;\n      }\n    })\n  }\n  });\n</script>"
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header-secondary-menu",
+    "header",
+    "header-mobile-navigation",
+    "custom_liquid_zFdwL7"
+  ]
+}

@@ -1,0 +1,1155 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_9by6iH": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Qygh7c": {
+          "type": "heading",
+          "settings": {
+            "text": "GET RARE ACCOUNTS AND ITEMS, <span class=\"gradient-tex\" t>INSTANTLY.</span>",
+            "marker_style": "style1",
+            "size": "h1",
+            "marker_color": "#fd6262"
+          }
+        },
+        "text_G6VMrh": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Instant delivery, 100% trusted sellers, 90 day warranty on every purchase.</strong></p>",
+            "custom_liquid": "",
+            "size": "text-size-regular"
+          }
+        },
+        "custom_liquid_k7Vwpx": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<!-- TrustBox script -->\n<script type=\"text/javascript\" src=\"//widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js\" async></script>\n<!-- End TrustBox script -->\n\n<!-- TrustBox widget - Micro Combo -->\n<div class=\"trustpilot-widget\" data-locale=\"en-US\" data-template-id=\"5419b6ffb0d04a076446a9af\" data-businessunit-id=\"6313b78e2e52b38231862470\" data-style-height=\"20px\" data-style-width=\"100%\" data-theme=\"dark\">\n  <a href=\"https://www.trustpilot.com/review/tapin.gg\" target=\"_blank\" rel=\"noopener\">Trustpilot</a>\n</div>\n<!-- End TrustBox widget -->"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Qygh7c",
+        "text_G6VMrh",
+        "custom_liquid_k7Vwpx"
+      ],
+      "custom_css": [
+        ".rich-text__inner > * {margin-bottom: 8px;}",
+        ".heading-has-gradient {font-style: italic; font-family: \"oswald-regular\", Impact, sans-serif; font-weight: 600; color: white; text-transform: uppercase; letter-spacing: 1.5px;}",
+        ".gradient-text {background: linear-gradient(to right, #a42ae2, #522ae2); -webkit-background-clip: text; -webkit-text-fill-color: transparent;}",
+        "@media (max-width: 768px) {.heading-has-gradient {letter-spacing: 0px; }}"
+      ],
+      "settings": {
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "rgba(0,0,0,0)",
+        "color_heading": "linear-gradient(268deg, rgba(164, 42, 226, 1), rgba(147, 13, 249, 1) 3%, rgba(238, 25, 255, 1) 100%)",
+        "color_text": "#ffffff",
+        "color_links": "#c960ff",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "60ed2e7d-3f50-428a-b546-03274d862db0": {
+      "type": "collection-list",
+      "custom_css": [],
+      "settings": {
+        "heading": "|Choose| Game",
+        "marker_style": "style1",
+        "description": "",
+        "heading_size": "small",
+        "collection_list": "{{ metaobjects.games_listing[\"games-listing-auewegne\"].popularity.value }}",
+        "image_ratio": "adapt",
+        "collection_layout": "carousel",
+        "style": "style1",
+        "text_alignment": "left",
+        "columns_desktop": 6,
+        "columns_mobile": "2",
+        "show_progress_bar": false,
+        "mobile_swipe": true,
+        "heading_position": "bottom-center",
+        "marker_color": "#a42ae2",
+        "text_color": "#dfdee1",
+        "overlay_color": "rgba(0,0,0,0)",
+        "overlay_opacity": 0,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "spacer_UNfTJP": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 0,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "rich_text_xw3fT4": {
+      "type": "rich-text",
+      "blocks": {
+        "button_XbNWL4": {
+          "type": "button",
+          "settings": {
+            "link_label": "View all games",
+            "link": "shopify://pages/find-teammate"
+          }
+        }
+      },
+      "block_order": [
+        "button_XbNWL4"
+      ],
+      "custom_css": [
+        ".button {background: #a42ae2; transition: background 0.3s ease-in-out;}",
+        ".button:hover {background: #9527cd;}",
+        ".button:focus {color: white;}"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "rgba(0,0,0,0)",
+        "color_heading": "#1a1c1d",
+        "color_text": "#2c2d2e",
+        "color_links": "#a42ae2",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "spacer_G77RCE": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 30,
+        "spacer_desktop": 0,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "collection_tabs_ccH4JX": {
+      "type": "collection-tabs",
+      "blocks": {
+        "collection_NAkiRD": {
+          "type": "collection",
+          "settings": {
+            "collection": "fortnite-2",
+            "enable_promotion": false,
+            "title": "Promotion",
+            "text": "Advertise a promotion or a sale",
+            "link_label": "Explore",
+            "content_position": "bottom-left",
+            "text_alignment": "left",
+            "link": "",
+            "use_text_button": false,
+            "block_link": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 70
+          }
+        },
+        "collection_cH6tWb": {
+          "type": "collection",
+          "settings": {
+            "collection": "grand-theft-auto-v-2",
+            "enable_promotion": false,
+            "title": "Promotion",
+            "text": "Advertise a promotion or a sale",
+            "link_label": "Explore",
+            "content_position": "bottom-left",
+            "text_alignment": "left",
+            "link": "",
+            "use_text_button": false,
+            "block_link": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 70
+          }
+        },
+        "collection_VetDCz": {
+          "type": "collection",
+          "settings": {
+            "collection": "roblox",
+            "enable_promotion": false,
+            "title": "Promotion",
+            "text": "Advertise a promotion or a sale",
+            "link_label": "Explore",
+            "content_position": "bottom-left",
+            "text_alignment": "left",
+            "link": "",
+            "use_text_button": false,
+            "block_link": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 70
+          }
+        },
+        "collection_7dxzbj": {
+          "type": "collection",
+          "settings": {
+            "collection": "league-of-legends-2",
+            "enable_promotion": false,
+            "title": "League of Legends",
+            "text": "Explore the best League of legends accounts and boosting services!",
+            "link_label": "Explore",
+            "content_position": "bottom-left",
+            "text_alignment": "left",
+            "link": "",
+            "use_text_button": false,
+            "block_link": "",
+            "overlay_color": "#340d48",
+            "overlay_opacity": 40
+          }
+        }
+      },
+      "block_order": [
+        "collection_NAkiRD",
+        "collection_cH6tWb",
+        "collection_VetDCz",
+        "collection_7dxzbj"
+      ],
+      "custom_css": [
+        ".collection-tabs__list-link:hover,.active.collection-tabs__list-link {background: #212338;}"
+      ],
+      "settings": {
+        "heading": "|Trending| Now 🔥",
+        "marker_style": "style2",
+        "description": "<p>Explore the Hottest Offers Trending in the Gaming World.</p>",
+        "product_limit": 10,
+        "columns_desktop": 5,
+        "show_progress_bar": false,
+        "marker_color": "#a42ae2",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "custom_liquid_B8FqTa": {
+      "type": "custom-liquid",
+      "settings": {
+        "full_width": false,
+        "custom_liquid": "<div style=\"display: flex; justify-content: center; align-items: center; height: 100px;\">\n    <a href=\"#chat\" class=\"chat-button\" onclick=\"openChat(event)\">\n       Need help? Chat with our sales team now!\n    </a>\n</div>\n\n<style>\n.chat-button {\n    font-size: 14px;\n    color: white !important; /* Mantiene el color blanco siempre */\n    background-color: #A42AE2; /* Nuevo color base */\n    padding: 14px 34px;\n    border-radius: 30px; /* Bordes redondeados */\n    text-decoration: none;\n    font-weight: bold;\n    text-align: center;\n    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;\n    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);\n    position: relative;\n    overflow: hidden;\n    display: inline-block;\n}\n\n.chat-button:hover {\n    background-color: #8000FF; /* Color más oscuro al pasar el mouse */\n    transform: scale(1.05);\n    box-shadow: 0px 6px 15px rgba(128, 0, 255, 0.5);\n}\n\n.chat-button:active {\n    background-color: #6A00CC; /* Color aún más oscuro al presionar */\n    color: white !important; /* Asegura que el texto se mantenga blanco */\n}\n</style>\n\n<script>\n  function openChat(event) {\n    event.preventDefault(); \n    event.stopPropagation(); \n\n    var chatButton = document.getElementById(\"ShopifyChat\")?.shadowRoot?.querySelector(\"button.chat-toggle\");\n    if (chatButton) {\n        chatButton.click();\n    } else {\n        console.warn(\"Chat widget not found!\");\n    }\n  }\n</script>"
+      }
+    },
+    "featured_collection_xwP4RA": {
+      "type": "featured-collection",
+      "settings": {
+        "heading": "Recently Sold ✅",
+        "marker_style": "style1",
+        "description": "<p>Join the Hype! These Deals Were Purchased in the Last 24 Hours!</p>",
+        "collection": "recently-sold",
+        "display_type": "carousel",
+        "product_limit": 12,
+        "columns_desktop": 6,
+        "show_view_all": false,
+        "mobile_swipe": true,
+        "show_progress_bar": false,
+        "marker_color": "#fd6262",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "multicolumn_F8b7aY": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_C6UWkE": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/secure_f52d2f6c-f607-46bf-9325-bc9c07d9bccf.png",
+            "image_full_width": true,
+            "image_link": "",
+            "title": "<secure>SECURE</secure><br>Money-Back Guaranteed",
+            "text": "<p>Every purchase at TapinShop is backed by our Money-Back Guarantee. If your order isn’t exactly as described, we’ll make it right or give you a full refund—no hassle, no worries. Shop confidently knowing you’re in safe hands.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_jyAgX6": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/support_9372e9a3-9835-4e75-8bf7-1ea9f0d57d10.png",
+            "image_full_width": true,
+            "image_link": "",
+            "title": "<support>SUPPORT</support><br>Chat with us anytime",
+            "text": "<p>Have questions or need help? Our 24/7 live support team is ready to assist you. If there’s any questions or you need help solving an issue with your order, we’re here to make sure your experience is flawless.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_WGwVJN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/prices.png",
+            "image_full_width": true,
+            "image_link": "",
+            "title": "<prices>SAVE MONEY</prices><br>Best Prices!",
+            "text": "<p>Get the best value for your money on premium accounts, rare items, and boosting services. TapInShop offers unbeatable prices compared to everyone else, while never compromising on quality.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_C6UWkE",
+        "column_jyAgX6",
+        "column_WGwVJN"
+      ],
+      "custom_css": [
+        "secure {color: #1acffd; font-size: 14px;}",
+        "support {color: #fdbd1a; font-size: 14px;}",
+        "prices {color: #97fd1a; font-size: 14px;}",
+        "a {color: #c960ff;}"
+      ],
+      "settings": {
+        "heading": "",
+        "marker_style": "style3",
+        "description": "",
+        "columns_desktop": 3,
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "text_alignment": "center",
+        "heading_size": "h5",
+        "color_heading": "#ffffff",
+        "marker_color": "#fd6262",
+        "color_text": "#cacce7",
+        "color_links": "#ffffff",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "slideshow_BjCVCJ": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_znmKEn": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/discord--ba.png",
+            "slide_link": "",
+            "video_background": false,
+            "badge_text": "",
+            "subheading": "<img src=\"https://cdn.shopify.com/s/files/1/0730/7332/8386/files/discordia_1.svg?v=1741207977\" alt=\"Discord\">",
+            "heading": "Join 10,000+ Happy Gamers on Tapin Discord",
+            "heading_size": "h1",
+            "content": "",
+            "description_size": "medium",
+            "content_position": "middle-center",
+            "text_alignment": "center",
+            "content_size": "medium",
+            "color_slidebg": "#050608",
+            "color_slidebg_opacity": 0,
+            "color_slidebg_blur": 0,
+            "color_text": "#ffffff",
+            "color_badge_bg": "#5865f2",
+            "color_badge_text": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "overlay_gradient": "linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.54) 100%)",
+            "button_1_text": "Join Now!",
+            "button_1_color": "white",
+            "button_1_link": "https://discord.gg/tapingg",
+            "use_text_button_1": false,
+            "button_2_text": "",
+            "button_2_color": "white",
+            "button_2_link": "",
+            "use_text_button_2": false
+          }
+        },
+        "slide_wyRUtc": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/TIKTOK--BA.png",
+            "slide_link": "",
+            "video_background": false,
+            "badge_text": "",
+            "subheading": "<img src=\"https://cdn.shopify.com/s/files/1/0730/7332/8386/files/tik-tok-white.svg?v=1741212110\" alt=\"TikTok\">",
+            "heading": "10 Million+ Views on TikTok",
+            "heading_size": "h1",
+            "content": "",
+            "description_size": "medium",
+            "content_position": "middle-center",
+            "text_alignment": "center",
+            "content_size": "medium",
+            "color_slidebg": "rgba(0,0,0,0)",
+            "color_slidebg_opacity": 0,
+            "color_slidebg_blur": 0,
+            "color_text": "#ffffff",
+            "color_badge_bg": "#3f72e5",
+            "color_badge_text": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "overlay_gradient": "linear-gradient(180deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.4) 100%)",
+            "button_1_text": "Tapin TikTok",
+            "button_1_color": "white",
+            "button_1_link": "https://www.tiktok.com/@tapin_clips",
+            "use_text_button_1": false,
+            "button_2_text": "",
+            "button_2_color": "white",
+            "button_2_link": "",
+            "use_text_button_2": false
+          }
+        },
+        "slide_mcUGyQ": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/tapin-shop-kk.png",
+            "slide_link": "",
+            "video_background": false,
+            "badge_text": "",
+            "subheading": "<img src=\"https://cdn.shopify.com/s/files/1/0730/7332/8386/files/tapin-logo.svg?v=1741213741\" alt=\"Tapin\">",
+            "heading": "Over 100,000 Items and Services sold since 2023",
+            "heading_size": "h1",
+            "content": "",
+            "description_size": "medium",
+            "content_position": "middle-center",
+            "text_alignment": "center",
+            "content_size": "medium",
+            "color_slidebg": "rgba(0,0,0,0)",
+            "color_slidebg_opacity": 0,
+            "color_slidebg_blur": 0,
+            "color_text": "#ffffff",
+            "color_badge_bg": "#3f72e5",
+            "color_badge_text": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 70,
+            "overlay_gradient": "linear-gradient(180deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.4) 100%)",
+            "button_1_text": "Explore",
+            "button_1_color": "white",
+            "button_1_link": "shopify://pages/all-games",
+            "use_text_button_1": true,
+            "button_2_text": "",
+            "button_2_color": "white",
+            "button_2_link": "",
+            "use_text_button_2": false
+          }
+        }
+      },
+      "block_order": [
+        "slide_znmKEn",
+        "slide_wyRUtc",
+        "slide_mcUGyQ"
+      ],
+      "custom_css": [
+        ".line-child {text-shadow: 0px 2px 10px rgba(0, 0, 0, 0.4);}"
+      ],
+      "settings": {
+        "desktop_height": "desktop-height-550",
+        "mobile_height": "mobile-height-450",
+        "full_width": false,
+        "autoplay": true,
+        "autoplay_length": 6,
+        "transition": "fade",
+        "controls": "arrows",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_8wFtM6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_ikHWEG": {
+          "type": "heading",
+          "settings": {
+            "text": "|Trusted| by Your Favorite Influencers",
+            "marker_style": "style3",
+            "size": "h2",
+            "marker_color": "#a42ae2"
+          }
+        },
+        "text_DJWJT8": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Top content creators and pro players trust Tapin Shop to elevate their gaming experience. Join them and see why Tapin Shop is the go-to choice for true gamers!</p>",
+            "custom_liquid": "",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ikHWEG",
+        "text_DJWJT8"
+      ],
+      "settings": {
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "rgba(0,0,0,0)",
+        "color_heading": "linear-gradient(91deg, rgba(255, 255, 255, 1), rgba(255, 255, 255, 1) 98.84%)",
+        "color_text": "#cacce7",
+        "color_links": "#ffffff",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "scrolling_images_JcKRBM": {
+      "type": "scrolling-images",
+      "blocks": {
+        "image_QFbfxR": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1bombaguy_20faf2c3-08a4-4a89-b774-aa6657049fdf.png",
+            "link": "",
+            "heading": "Bomba Guy",
+            "text": ""
+          }
+        },
+        "image_KehUFT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2davie_70ffcdf5-b9c9-41b6-9ef1-ecac6e8ac33a.png",
+            "link": "",
+            "heading": "DAVIE!",
+            "text": ""
+          }
+        },
+        "image_zDQTcb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3doaenel_d367e52c-84e6-480d-839d-165278cc34c5.png",
+            "link": "",
+            "heading": "Doaenel",
+            "text": ""
+          }
+        },
+        "image_qGwjrK": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/xen-plalism_a8e026b2-54e5-4bd8-bc18-b674bbdf5c33.png",
+            "link": "",
+            "heading": "Xen Plalism",
+            "text": ""
+          }
+        },
+        "image_mekGcn": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/4drututt_8b5c1d94-79d7-4834-a8dc-ff74f26dd37d.png",
+            "link": "",
+            "heading": "Drututt",
+            "text": ""
+          }
+        },
+        "image_rdXhQ8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/9tarzaned_46d7f0a7-4867-48d4-af76-ffcd0b3895d3.png",
+            "link": "",
+            "heading": "Tarzaned",
+            "text": ""
+          }
+        },
+        "image_hipaiY": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/5aianjeff_3fc229f6-e394-43e1-b7a3-ef070d792685.png",
+            "link": "",
+            "heading": "AsianJeff",
+            "text": ""
+          }
+        },
+        "image_eKmM9P": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/6layvee_26194733-37f5-47f5-9533-a7509a0db5f1.png",
+            "link": "",
+            "heading": "Layvee",
+            "text": ""
+          }
+        },
+        "image_TCUBmm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/7rav_601fa0db-f6c3-4393-ae11-a964164d1156.png",
+            "link": "",
+            "heading": "Rav",
+            "text": ""
+          }
+        },
+        "image_tAdqDm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/9rival_e4c1de09-be2d-4e3d-a1b8-7f828bf231b6.png",
+            "link": "",
+            "heading": "9rival",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_QFbfxR",
+        "image_KehUFT",
+        "image_zDQTcb",
+        "image_qGwjrK",
+        "image_mekGcn",
+        "image_rdXhQ8",
+        "image_hipaiY",
+        "image_eKmM9P",
+        "image_TCUBmm",
+        "image_tAdqDm"
+      ],
+      "custom_css": [
+        ".scrolling-images--content {margin-top: 12px;}"
+      ],
+      "settings": {
+        "image_ratio": "adapt",
+        "column_spacing": "medium",
+        "image_alignment": "top",
+        "direction": "left",
+        "speed": "30s",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "countdown_banner_e43TTJ": {
+      "type": "countdown-banner",
+      "settings": {
+        "full_width": false,
+        "section_layout": "horizontal",
+        "desktop_height": "desktop-height-auto",
+        "mobile_height": "mobile-height-auto",
+        "subheading": "special offer!",
+        "heading": "☀️ Summer Sale is On! ☀️",
+        "heading_size": "h2",
+        "content": "⏳ The freshest deals of the season just dropped. Get <b>20% OFF</b> everything before the clock hits zero.\n<b>Once it's gone, it's gone!</b>",
+        "content_size": "medium",
+        "button_text": "Shop Now!",
+        "button_link": "shopify://pages/find-teammate",
+        "timer_year": 2025,
+        "timer_month": "07",
+        "timer_day": "31",
+        "timer_hour": "00",
+        "timer_minute": "00",
+        "color_bg": "#a42ae2",
+        "color_text": "#ffffff",
+        "overlay_color": "#2e0c40",
+        "overlay_opacity": 90,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "spacer_zPWfUh": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 50,
+        "spacer_desktop": 40,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "rich_text_MQnwbh": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8hJ8xU": {
+          "type": "heading",
+          "settings": {
+            "text": "Get What You Need in Just |3 Simple Steps|",
+            "marker_style": "style3",
+            "size": "h2",
+            "marker_color": "#a42ae2"
+          }
+        },
+        "text_bgMeyD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From selecting your game to instant delivery, we’ve made upgrading your gaming experience fast, secure, and hassle-free.</p>",
+            "custom_liquid": "",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8hJ8xU",
+        "text_bgMeyD"
+      ],
+      "settings": {
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "rgba(0,0,0,0)",
+        "color_heading": "linear-gradient(228deg, rgba(255, 255, 255, 1), rgba(255, 255, 255, 1) 100%)",
+        "color_text": "#cacce7",
+        "color_links": "#c960ff",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "scrolling_content_GMnbNw": {
+      "type": "scrolling-content",
+      "blocks": {
+        "section_KCANrm": {
+          "type": "section",
+          "settings": {
+            "image": "shopify://shop_images/step1.png",
+            "badge": "STEP 1",
+            "subheading": "",
+            "heading": "<h4>Select Your Game</h4>",
+            "marker_style": "style1",
+            "heading_size": "small",
+            "content": "<p>Browse through our collection of top games like League of Legends, Valorant, Fortnite, and more. Find the perfect account, currency, or boost that fits your gaming needs!</p>",
+            "description_size": "h3",
+            "button_text": "",
+            "button_link": "",
+            "marker_color": "#fd6262",
+            "color_bg_badge": "#1acffd",
+            "color_badge": "#ffffff"
+          }
+        },
+        "section_TKJpGC": {
+          "type": "section",
+          "settings": {
+            "image": "shopify://shop_images/test2b.png",
+            "badge": "STEP 2",
+            "subheading": "",
+            "heading": "<h4>Customize Your Order</h4>",
+            "marker_style": "style1",
+            "heading_size": "small",
+            "content": "<p>Use our filters to easily select the price, region, rank, skins, or champions you’re looking for. Securely check out using one of our multiple payment options!</p>",
+            "description_size": "h3",
+            "button_text": "",
+            "button_link": "",
+            "marker_color": "#fd6262",
+            "color_bg_badge": "#fdbd1a",
+            "color_badge": "#ffffff"
+          }
+        },
+        "section_aWkx6n": {
+          "type": "section",
+          "settings": {
+            "image": "shopify://shop_images/step3.jpg",
+            "badge": "STEP 3",
+            "subheading": "",
+            "heading": "<h4>Get Instant Access</h4>",
+            "marker_style": "style1",
+            "heading_size": "small",
+            "content": "<p>Once your order is complete, you’ll receive it instantly. Jump into the action and enjoy your upgraded gaming experience right away!</p>",
+            "description_size": "h3",
+            "button_text": "",
+            "button_link": "",
+            "marker_color": "#fd6262",
+            "color_bg_badge": "#97fd1a",
+            "color_badge": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "section_KCANrm",
+        "section_TKJpGC",
+        "section_aWkx6n"
+      ],
+      "custom_css": [
+        ".inline-badge {color: #000;}",
+        ".inline-badge:before {background: #000;}"
+      ],
+      "settings": {
+        "desktop_layout": "text_first",
+        "mobile_swipe": true,
+        "dots": true,
+        "color_bg": "#050608",
+        "color_heading": "#ffffff",
+        "color_text": "#cacce7",
+        "color_links": "#c960ff",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_L74WBP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_kqFGma": {
+          "type": "heading",
+          "settings": {
+            "text": "What Gamers Are Saying",
+            "marker_style": "style2",
+            "size": "h2",
+            "marker_color": "#a42ae2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_kqFGma"
+      ],
+      "settings": {
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "rgba(0,0,0,0)",
+        "color_heading": "linear-gradient(310deg, rgba(17, 189, 251, 1) 15%, rgba(33, 249, 150, 1) 85%)",
+        "color_text": "#dfdee1",
+        "color_links": "#c960ff",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "bbe1b14c-ffcc-46f3-8d0a-a83a6122cbc4": {
+      "type": "customer-reviews",
+      "blocks": {
+        "review_yyJEFe": {
+          "type": "review",
+          "settings": {
+            "product_handle": "",
+            "stars": "5",
+            "heading": "Awesome!",
+            "text": "“Got my League account instantly, no issues. Great prices and fast service! Recommended”",
+            "author": "Reav",
+            "author_image": "shopify://shop_images/image-1.png"
+          }
+        },
+        "review_PJmr7y": {
+          "type": "review",
+          "settings": {
+            "product_handle": "",
+            "stars": "5",
+            "heading": "Hit Diamond",
+            "text": "“Duo boosting was the best decision I’ve made. Finally hit Diamond!”\n🔥",
+            "author": "HakuHS",
+            "author_image": "shopify://shop_images/image-2.png"
+          }
+        },
+        "review_ia3TE3": {
+          "type": "review",
+          "settings": {
+            "product_handle": "",
+            "stars": "5",
+            "heading": "EZ",
+            "text": "“Easily the best place to buy gaming accounts. Way smoother than other sites.”",
+            "author": "HIYA07",
+            "author_image": "shopify://shop_images/image.png"
+          }
+        },
+        "review_cjYFVj": {
+          "type": "review",
+          "settings": {
+            "product_handle": "",
+            "stars": "5",
+            "heading": "Great",
+            "text": "\"Bought a League of Legends account—smooth transaction, great support, and totally satisfied with my account\"",
+            "author": "Dulantzii",
+            "author_image": "shopify://shop_images/image-3.png"
+          }
+        }
+      },
+      "block_order": [
+        "review_yyJEFe",
+        "review_PJmr7y",
+        "review_ia3TE3",
+        "review_cjYFVj"
+      ],
+      "settings": {
+        "heading": "",
+        "description": "",
+        "columns": 4,
+        "autoplay": true,
+        "autoplay_length": 5,
+        "color_bg": "#161a23",
+        "color_heading": "#ffffff",
+        "color_text": "#cacce7",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "progress_bars_egwg3z": {
+      "type": "progress-bars",
+      "blocks": {
+        "progress_D7HGXB": {
+          "type": "progress",
+          "settings": {
+            "heading": "Positive Reviews",
+            "final_position": 98,
+            "color_bar": "linear-gradient(310deg, rgba(2, 255, 167, 1), rgba(0, 183, 119, 1) 100%)"
+          }
+        },
+        "progress_tpKbpm": {
+          "type": "progress",
+          "settings": {
+            "heading": "Successful Deals",
+            "final_position": 100,
+            "color_bar": "linear-gradient(90deg, rgba(87, 120, 255, 1), rgba(151, 21, 214, 1) 100%)"
+          }
+        },
+        "progress_eTie6D": {
+          "type": "progress",
+          "settings": {
+            "heading": "Satisfied Sellers",
+            "final_position": 94,
+            "color_bar": "linear-gradient(90deg, rgba(87, 120, 255, 1), rgba(151, 21, 214, 1) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "progress_D7HGXB",
+        "progress_tpKbpm",
+        "progress_eTie6D"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 768px) {.progress-bars {max-width: calc(100vw - 20px); }}"
+      ],
+      "settings": {
+        "columns_desktop": 3,
+        "color_bg": "#161a23",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "spacer_tfU7YR": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 50,
+        "spacer_desktop": 80,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "scrolling_text_4T3WBP": {
+      "type": "scrolling-text",
+      "blocks": {
+        "text_DEzMrW": {
+          "type": "text",
+          "settings": {
+            "text": "Safe Transactions",
+            "link": "",
+            "outline_text": false
+          }
+        },
+        "text_AWBBVA": {
+          "type": "text",
+          "settings": {
+            "text": "No Hassle",
+            "link": "",
+            "outline_text": false
+          }
+        },
+        "text_Enf3wD": {
+          "type": "text",
+          "settings": {
+            "text": "Fast Delivery",
+            "link": "",
+            "outline_text": false
+          }
+        }
+      },
+      "block_order": [
+        "text_DEzMrW",
+        "text_AWBBVA",
+        "text_Enf3wD"
+      ],
+      "settings": {
+        "height": "height-auto",
+        "full_width": true,
+        "direction": "right",
+        "speed": "20s",
+        "rotation": 2,
+        "negative_rotation": true,
+        "font_family": "heading",
+        "text_size": 42,
+        "text_uppercase": false,
+        "image_size": "large",
+        "color_bg": "#11141b",
+        "color_text": "#1a1e29",
+        "overlay_color": "#11141b",
+        "overlay_opacity": 100,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "scrolling_text_yyj9Qy": {
+      "type": "scrolling-text",
+      "blocks": {
+        "text_p3Y8dP": {
+          "type": "text",
+          "settings": {
+            "text": "Over 1000+ TrustPilot Reviews—Join the Marketplace Gamers Trust!",
+            "link": "",
+            "outline_text": false
+          }
+        },
+        "text_3yPe9H": {
+          "type": "text",
+          "settings": {
+            "text": "Verified High Quality Sellers. Safe Transactions. No Hassle",
+            "link": "",
+            "outline_text": false
+          }
+        },
+        "text_n3cf3J": {
+          "type": "text",
+          "settings": {
+            "text": "Tap In and Turn Your Gaming Assets Into Cash Today!",
+            "link": "",
+            "outline_text": false
+          }
+        }
+      },
+      "block_order": [
+        "text_p3Y8dP",
+        "text_3yPe9H",
+        "text_n3cf3J"
+      ],
+      "settings": {
+        "height": "height-auto",
+        "full_width": true,
+        "direction": "left",
+        "speed": "50s",
+        "rotation": 2,
+        "negative_rotation": false,
+        "font_family": "heading",
+        "text_size": 42,
+        "text_uppercase": false,
+        "image_size": "large",
+        "color_bg": "#1a1e29",
+        "color_text": "#30374b",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "spacer_eTVTD7": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 50,
+        "spacer_desktop": 80,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "collapsible_content_6NJx4e": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_tab_RTEFLY": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What is Tapin Shop?",
+            "open": true,
+            "content": "<p>Tapin Shop is a trusted platform where you can safely buy video game accounts and boosting services. We provide a secure, reliable, and seamless experience for gamers looking to enhance their gameplay.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_tD7wpJ": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why you should choose us?",
+            "open": false,
+            "content": "<p>We prioritize your safety and satisfaction. Our accounts are verified, and our boosting services are handled by professional players, ensuring fast and secure results. Plus, our customer support is always available to assist you.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_GDJNja": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Are the accounts safe?",
+            "open": false,
+            "content": "<p>Yes, all our accounts go through a rigorous verification process to ensure they are safe and free of any risks. We only sell accounts that meet high-quality standards, so you can play with peace of mind.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_BKKcaj": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is my personal information secure?",
+            "open": false,
+            "content": "<p>Absolutely! We use advanced encryption methods to protect your personal data. Your privacy and security are our top priorities, and we ensure that your information is never shared with third parties.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_RTEFLY",
+        "collapsible_tab_tD7wpJ",
+        "collapsible_tab_GDJNja",
+        "collapsible_tab_BKKcaj"
+      ],
+      "custom_css": [],
+      "settings": {
+        "heading": "FAQ",
+        "marker_style": "style1",
+        "description": "<p>At Tapin Shop, we want your experience to be safe and easy.</p><p>Here you'll find answers to the most common questions about our store.</p>",
+        "color_bg": "rgba(0,0,0,0)",
+        "color_heading": "#ffffff",
+        "marker_color": "#fd6262",
+        "color_text": "#cacce7",
+        "color_links": "#c960ff",
+        "color_border": "#2b2b31",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "background_video_ciRcjE": {
+      "type": "background-video",
+      "blocks": {
+        "subheading_fcwGb3": {
+          "type": "subheading",
+          "settings": {
+            "text": "START NOW!"
+          }
+        },
+        "heading_A7xb34": {
+          "type": "heading",
+          "settings": {
+            "text": "Reach Your Full Potential",
+            "heading_size": "h1-large"
+          }
+        },
+        "text_yqHDeb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Tapin Shop we help you take your gaming account to its full potential. Whether you need a rank boost or just want a better account, we’ve got you covered.</p>",
+            "description_size": "small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_fcwGb3",
+        "heading_A7xb34",
+        "text_yqHDeb"
+      ],
+      "custom_css": [
+        ".subheading {color: #c960ff;}"
+      ],
+      "settings": {
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "full_width": true,
+        "video_controls": false,
+        "video": "",
+        "video_hosted": "shopify://files/videos/bg.footer-lol.mp4",
+        "overlay_color": "#230d2e",
+        "overlay_opacity": 80,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    }
+  },
+  "order": [
+    "rich_text_9by6iH",
+    "60ed2e7d-3f50-428a-b546-03274d862db0",
+    "spacer_UNfTJP",
+    "rich_text_xw3fT4",
+    "spacer_G77RCE",
+    "collection_tabs_ccH4JX",
+    "custom_liquid_B8FqTa",
+    "featured_collection_xwP4RA",
+    "multicolumn_F8b7aY",
+    "slideshow_BjCVCJ",
+    "rich_text_8wFtM6",
+    "scrolling_images_JcKRBM",
+    "countdown_banner_e43TTJ",
+    "spacer_zPWfUh",
+    "rich_text_MQnwbh",
+    "scrolling_content_GMnbNw",
+    "rich_text_L74WBP",
+    "bbe1b14c-ffcc-46f3-8d0a-a83a6122cbc4",
+    "progress_bars_egwg3z",
+    "spacer_tfU7YR",
+    "scrolling_text_4T3WBP",
+    "scrolling_text_yyj9Qy",
+    "spacer_eTVTD7",
+    "collapsible_content_6NJx4e",
+    "background_video_ciRcjE"
+  ]
+}
