@@ -70,7 +70,7 @@ if (!customElements.get("pagination")) {
         },
         {
           threshold: [0, 0.5, 1],
-          rootMargin: "150px 0px",
+          rootMargin: "400px 0px",
         }
       );
       base.observer.observe(base);
@@ -86,9 +86,9 @@ if (!customElements.get("pagination")) {
           const scrollTop =
             window.pageYOffset || document.documentElement.scrollTop;
 
-          const nearBottom = scrollTop + windowHeight >= documentHeight - 220;
+          const nearBottom = scrollTop + windowHeight >= documentHeight - 600;
 
-          const elementNearVisible = rect.top <= windowHeight + 220;
+          const elementNearVisible = rect.top <= windowHeight + 600;
 
           if (
             (nearBottom || elementNearVisible) &&
